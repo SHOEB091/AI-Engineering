@@ -1,0 +1,24 @@
+[
+    {
+        "candidate_name": "Shoeb Iqbal",
+        "matching_skills": [
+            "Python",
+            "REST API Development",
+            "SQL",
+            "PostgreSQL",
+            "Data Structures and Algorithms",
+            "AWS",
+            "Docker",
+            "Redis",
+            "CI/CD"
+        ],
+        "missing_skills": [
+            "FastAPI",
+            "Django"
+        ],
+        "experience_requirement_met": true,
+        "score": 75.0,
+        "verdict": "The candidate meets the minimum experience requirement and has strong matching skills in Python, REST APIs, SQL, PostgreSQL, and Data Structures. They also possess several preferred skills like AWS, Docker, Redis, and CI/CD. However, they lack specific experience with FastAPI and Django, which are required skills for this role. The candidate's experience is heavily weighted towards Java/Spring Boot and frontend technologies, which may require a transition period to focus on the Python backend stack.",
+        "resume_file": "ShoebIqbal_Final_Resume.pdf"
+    }
+]
